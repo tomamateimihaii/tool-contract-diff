@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-contract-diff"
+version = "0.1.0"
+description = "Review changes to the names, descriptions, and schemas of agent tools"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+tool-contract-diff = "tool_contract_diff:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["tool_contract_diff"]

@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "search_notes",
+        "description": "Find notes by title.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {"query": {"type": "string"}, "limit": {"type": "integer", "minimum": 1}},
+          "required": ["query"]
+        }
+      },
+      {"name": "list_topics", "inputSchema": {"type": "object"}}
+    ]
+  }
+}

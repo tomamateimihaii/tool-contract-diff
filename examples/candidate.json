@@ -1,0 +1,14 @@
+{
+  "tools": [
+    {"name": "read_note", "inputSchema": {"type": "object", "properties": {"id": {"type": "string"}}}},
+    {
+      "name": "search_notes",
+      "description": "Find notes by title or tag.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {"query": {"type": "string"}, "limit": {"type": "integer", "minimum": 2}},
+        "required": ["query", "limit"]
+      }
+    }
+  ]
+}
